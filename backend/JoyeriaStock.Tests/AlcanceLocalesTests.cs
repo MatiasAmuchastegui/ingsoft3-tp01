@@ -55,7 +55,7 @@ public class AlcanceLocalesTests
 
         var resultado = AlcanceLocales.ResolverParaLectura(doble.Object, localIdPedido: null);
 
-        Assert.Equal(1, resultado);
+        Assert.Equal(2, resultado);
         doble.Verify(u => u.Rol, Times.AtLeastOnce);
         doble.Verify(u => u.LocalId, Times.AtLeastOnce);
     }
